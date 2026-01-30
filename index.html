@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sujana Kasireddy | HTML Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body { scroll-behavior: smooth; background: #f4f6f9; color: #333; }
+
+    /* Navbar */
+    header {
+      position: fixed; top: 0; width: 100%; z-index: 1000;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 40px; background: linear-gradient(90deg,#1d2671,#c33764);
+      color: #fff;
+    }
+    .logo h2 { font-size: 22px; }
+    .logo p { font-size: 12px; opacity: 0.9; }
+    nav a {
+      margin-left: 20px; text-decoration: none; color: #fff; font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #ffdd57; }
+
+    section { padding: 45px 50px; }
+    h1.section-title {
+      text-align: center; margin-bottom: 18px; font-size: 32px;
+      color: #1d2671;
+    }
+
+    /* About */
+    .about-box {
+      max-width: 100%; width: 100%;
+      margin: auto; background: #fff;
+      padding: 35px 60px;
+      line-height: 1.8;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap: 18px;
+    }
+    .project-card {
+      background: #fff; padding: 25px; border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+      transition: transform 0.3s;
+    }
+    .project-card:hover { transform: translateY(-8px); }
+    .project-card h3 { color: #c33764; margin-bottom: 10px; }
+    .project-card a { text-decoration: none; color: #1d2671; font-weight: bold; }
+
+    /* HTML Course */
+    .html-table {
+      display: grid; grid-template-columns: 1fr 2fr; gap: 30px;
+      background: #fff; padding: 40px; border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    .symbols {
+      font-size: 80px; text-align: center; color: #c33764;
+    }
+
+    /* CTA */
+    .cta {
+      text-align: center; background: linear-gradient(135deg,#c33764,#1d2671);
+      color: #fff; padding: 30px; border-radius: 18px;
+    }
+    .cta a {
+      display: inline-block; margin-top: 20px; padding: 12px 30px;
+      background: #ffdd57; color: #333; border-radius: 30px;
+      text-decoration: none; font-weight: bold;
+    }
+
+    /* Tap Academy */
+    .tap {
+      text-align: center; background: #fff; padding: 35px;
+      border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    iframe { width: 100%; height: 280px; border-radius: 15px; margin-top: 15px; }
+
+    footer {
+      text-align: center; padding: 14px; background: #1d2671; color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <h2>Tap Academy</h2>
+    <p>Website built by Sujana Kasireddy</p>
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#whyhtml">Why HTML</a>
+  </nav>
+</header>
+
+<section id="about" style="padding-top:80px;">
+  <h1 class="section-title">About Me</h1>
+  <div class="about-box">
+    <p>Hello! I'm <strong>Sujana Kasireddy</strong>, a passionate <strong>Full Stack Web Developer</strong> with a strong foundation in HTML, CSS, JavaScript, and modern web technologies. I love crafting clean, responsive, and user‑friendly websites. My journey in web development is driven by curiosity, creativity, and continuous learning.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h1 class="section-title">MY HTML PROJECTS</h1>
+  <div class="projects-grid">
+    <div class="project-card"><h3>🚀 Multimedia Blog</h3><p>HTML, Audio, Video</p><a href="https://sujanakasireddy.github.io/My-Multimedia-Blog/" target="_blank">View Project</a></div>
+    <div class="project-card"><h3>🚀 Life Skills Portfolio</h3><p>HTML, CSS</p><a href="https://sujanakasireddy.github.io/My-life-Skills-Portfolio/" target="_blank">View Project</a></div>
+    <div class="project-card"><h3>🚀 Personal Portfolio</h3><p>HTML, CSS</p><a href="https://sujanakasireddy.github.io/My-Portfolio/" target="_blank">View Project</a></div>
+    <div class="project-card"><h3>🚀 Course Registration</h3><p>HTML Forms</p><a href="https://sujanakasireddy.github.io/Course-Registration-Form/" target="_blank">View Project</a></div>
+    <div class="project-card"><h3>🚀 Travel Guide</h3><p>HTML, Images</p><a href="https://sujanakasireddy.github.io/Travelling-Destination-Guide/" target="_blank">View Project</a></div>
+  </div>
+</section>
+
+<section id="whyhtml">
+  <h1 class="section-title">About the Course</h1>
+  <div class="html-table">
+    <div class="symbols">&lt; / &gt;</div>
+    <div>
+      <h2>What is HTML?</h2>
+      <p><strong>HTML (HyperText Markup Language)</strong> is the backbone of the web. It defines the structure of web pages using elements and tags. HTML allows developers to create headings, paragraphs, links, images, forms, and much more, making it the foundation of every website.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="cta">
+    <h2>Restart to start your Web Development Journey?</h2>
+    <p>Explore my projects and see how HTML turns ideas into reality.</p>
+    <a href="#projects">Explore My Projects</a>
+  </div>
+</section>
+
+<section class="tap" id="tap-academy">
+  <h1 class="section-title">Official TAP Academy</h1>
+  <h3>Visit the official website to explore courses and many more...</h3>
+  <p><a href="https://thetapacademy.com" target="_blank">https://thetapacademy.com</a></p>
+  <h2 style="margin-top:30px; color:#c33764;">Tap Academy Location</h2>
+  <p style="font-size:16px;">BTM Layout, Bengaluru, Karnataka, India</p>
+  <iframe src="https://www.google.com/maps?q=Tap%20Academy%20BTM%20Layout%20Bengaluru&output=embed"></iframe>
+</section>
+
+<section id="github-linkedin" style="text-align:center;">
+  <h1 class="section-title">Connect With Me</h1>
+  <div style="display:flex; justify-content:center; gap:50px; font-size:18px; align-items:center;">
+    <a href="https://github.com/Sujanakasireddy" target="_blank" style="display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:bold; color:#1d2671;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="32" />
+      GitHub
+    </a>
+    <a href="https://www.linkedin.com/in/sujana-kasireddy" target="_blank" style="display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:bold; color:#0a66c2;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="32" />
+      LinkedIn
+    </a>
+  </div>
+</section>
+
+
+
+
+
+<footer>
+  <p>Sujana Kasireddy © 2026 | Bengaluru, Karnataka, India</p>
+</footer>
+
+</body>
+</html>
